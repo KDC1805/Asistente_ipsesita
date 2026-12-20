@@ -1,0 +1,16 @@
+pregunta;respuesta_esperada;fuente_esperada
+¿cuál es el saldo total de cartera 2018?; 47.271.199.623 ;CARTERA 2018 INFORME.xlsx - Hoja2
+¿cuál es el saldo del cliente ICA?; 391.302.376 ;CARTERA 2018 INFORME.xlsx - Hoja2
+¿cuál es el saldo del departamento Cauca?; 1.506.733.639 ;cartera_eps.xlsx - SAS
+¿cuál es el saldo del usuario DCB?; 3.743.652.706 ;cartera_eps.xlsx - SAS (2)
+¿cuál es el saldo del vendedor 35 y usuario DCB?; 3.743.652.706 ;cartera_eps.xlsx - SAS (2)
+¿Quévendedor y usuario tiene la factura X--2 1830?; Vendedor 35, usuario DCB ;cartera_eps.xlsx - SAS (2)
+¿cuánto se consignó para la factura 4616?; 567.628.775 ;FTRIN.xlsx - Hoja1 (2)
+¿cuánto se legalizó para la factura X--WX4685?; 645559,00, pendiente por aplicar ;pagos RBT 23-10-2018.xlsx - 2117-1438
+¿Qué ajustes se solicitaron para la facturación de evento?; Usar el modelo de comprobante de fórmula y cargar una factura de venta ;F-GD-02 V5 ACTA DE REUNION ....docx
+¿Qué campos se aceptaron para la formula médica?; 3 diagnósticos, departamento, dosis y frecuencia, y portabilidad SI/NO ;F-GD-02 V5 ACTA DE REUNION ....docx
+¿cómo se corrige una formula médica?; Antes del comprobante de dispensación se modifica la fórmula, después se realiza un ajuste de entrada ;F-GD-02 V5 ACTA DE REUNION ....docx
+¿Qué solicitó el oficio de  cobro?; Proyección y ejecución de pagos ;2019-COMUNICACIÓN EXTERNA.pdf
+¿Qué saldo quedaría si el cliente ICA paga el 20%?; Supuesto: 313041901,12 ;CARTERA 2018 INFORME.xlsx - Hoja2
+¿cómo sería un oficio de cobro para el cliente AME?; Borrador persuasivo basado en el saldo de AME y el modelo del oficio ;CARTERA 2018 INFORME.xlsx - Hoja2, 2019-COMUNICACIÓN EXTERNA.pdf
+¿Qué saldo quedaría si el usuario DCB recupera el 10%?; Supuesto: 3369287435,40 ;cartera_eps.xlsx - SAS (2)

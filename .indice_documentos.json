@@ -1,0 +1,145 @@
+{
+  "actualizado": "2026-12-19T00:53:34.885423+00:00",
+  "documentos": [
+    {
+      "archivo": "2019-COMUNICACIÓN EXTERNA.pdf",
+      "tipo": ".pdf",
+      "tamano": 49572,
+      "modificado": 1797473831240627500,
+      "sha256": "e2b7933c107c9f2108c9437bf89e1e6ff61a172b04c1cf8e38905bbea08a7538",
+      "texto": "Popayán, 24 de julio de 2019 \nDoctor \nCAMILO OTERO CABRERA SANDOVAL \nDirector departamental  \n \n \n \n \nAsunto: respuesta OFC \n \n \nApreciado doctor \nDe manera atenta me permito dar respuesta a su solicitud radicada bajo \nnúmero OFC de fecha 23 de julio de 2019, mediante la cual solicita \ninformación respecto a la situación que se presenta actualmente con \nrelación a los usuarios de EPS con la SECRETARIA DE SALUD DEPARTAMENTAL, \nrespecto a la prestación de servicios de tecnologías NO INCLUIDOS EN EL \nPLAN DE BENEFICOS DE SALUD. \n \nTal como se notificó de manera oficiosa el día 14 de febrero de 2019, \nmediante ofico (anexo copia), la Secretaria De Salud Departamental \npresenta una morosidad en su cartera, suma que en su momento ascendía \na 53.129.121.214, hoy representa un valor de 80.442.486.904  se solicitó \nformalmente proyección y ejecución de pagos para cumplir con la \nobligaciones en del sector , la cual no tuvo una respuesta satisfactoria por \nparte del ente . \n \nDado lo anteriormente expuesto el día 28 de febrero del año 2019 mediante \noficio CE , se notificó el cierre de servicios a usuarios de EPS  por el no pago \nde servicios de tecnologías NO PBS por parte de la Secretaria \nDepartamental a partir del 01 de marzo del mismo año, debidamente \nnotificado en GOBERNACIÓN \nPara nosotros es muy importante seguir sirviéndole, contar con su \npermanencia y confianza, por ello estamos comprometidos en la búsqueda \nde las mejores soluciones a sus necesidades con la satisfacción de sus \nexpectativas \n \n \n \nCordialmente, \n \n \n \nCisco cabrera  \nJefe de cartera  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n "
+    },
+    {
+      "archivo": "CARTERA 2018 INFORME.xlsx",
+      "tipo": ".xlsx",
+      "tamano": 12466,
+      "modificado": 1797475942000000000,
+      "sha256": "1d6f03d822c4ae44881305b5be524b551cc2f28cc07f94a08e307afa7e46432a",
+      "hojas": [
+        {
+          "nombre": "Hoja2",
+          "filas": 42,
+          "columnas": 5,
+          "encabezados": [
+            "NIT / CC",
+            "RAZON SOCIAL",
+            "VALOR NETO",
+            "VR,IMPUESTO",
+            "SALDO DOCTO"
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "cartera_eps.xlsx",
+      "tipo": ".xlsx",
+      "tamano": 4906074,
+      "modificado": 1797478064353319700,
+      "sha256": "e7d77bc983c28ac1ee8bed168b11759cbd9dd49801e42d756d6b956fb6166fa1",
+      "hojas": [
+        {
+          "nombre": "SAS",
+          "filas": 24816,
+          "columnas": 14,
+          "encabezados": [
+            "EMPRESA",
+            "BODEGA",
+            "PREFIJO",
+            "FACTURA",
+            "FECHA",
+            "FECHA VTO",
+            "ANT DE IVA",
+            "IVA",
+            "VALOR",
+            "SALDO",
+            "COD",
+            "None",
+            "None",
+            "None"
+          ]
+        },
+        {
+          "nombre": "SAS (2)",
+          "filas": 45170,
+          "columnas": 15,
+          "encabezados": [
+            "MODALIDAD",
+            "EMPRESA",
+            "BODEGA",
+            "codigo factura",
+            "PREFIJO",
+            "FACTURA",
+            "FECHA",
+            "FECHA VTO",
+            "ANT DE IVA",
+            "IVA",
+            "VALOR",
+            "SALDO",
+            "COD",
+            "VDR",
+            "USER"
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "F-GD-02 V5 ACTA DE REUNION ....docx",
+      "tipo": ".docx",
+      "tamano": 29532,
+      "modificado": 1797473322000000000,
+      "sha256": "475b0aafaa7e84e832779a94cbdc9d3e0a5de2ae267c3abd8a7d5acc61ef0c75",
+      "texto": ""
+    },
+    {
+      "archivo": "FTRIN.xlsx",
+      "tipo": ".xlsx",
+      "tamano": 14562,
+      "modificado": 1797475957000000000,
+      "sha256": "58afae875e23ea5a64583bf334f3e00ee8d17bdd5f62db9a0f37fb17c808fc3e",
+      "hojas": [
+        {
+          "nombre": "Hoja1 (2)",
+          "filas": 32,
+          "columnas": 10,
+          "encabezados": [
+            "FECHA ",
+            " VENCIMIENTO",
+            "No TRAN",
+            "VR PRESENTE",
+            "VR CONSIGNADO",
+            "COMISION",
+            "IVA",
+            "RTEFTE",
+            "TOTAL",
+            "FACTURA"
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "pagos RBT 23-10-2018.xlsx",
+      "tipo": ".xlsx",
+      "tamano": 89635,
+      "modificado": 1797478061000000000,
+      "sha256": "c795b53ac35419dbc0a3e44da7be935330efa6c271b3e919996782949f6e647f",
+      "hojas": [
+        {
+          "nombre": "2117-1438",
+          "filas": 1565,
+          "columnas": 9,
+          "encabezados": [
+            "top_codi",
+            "fac_nfap",
+            "Valor Total",
+            "ReteIva",
+            "ReteFte",
+            "Total Cta Por Pagar",
+            "Saldo",
+            "Valor legalizado",
+            "radicado"
+          ]
+        }
+      ]
+    }
+  ]
+}

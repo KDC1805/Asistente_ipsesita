@@ -1,0 +1,13 @@
+{
+  "files.exclude": {
+    "**/.venv": false,
+    "**/.venv/**": false,
+    ".venv": false,
+    ".venv/**": false
+  },
+  "search.exclude": {
+    "**/.venv": false,
+    "**/.venv/**": false
+  },
+  "explorer.excludeGitIgnore": false
+}
