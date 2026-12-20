@@ -1,5 +1,9 @@
 # Ipsesita: asistente de cartera de Super_ips
 
+IPssita es un asistente de consulta de cartera de una empresa dedica a la prestación de servicios de salud de tecnologías cubiertas por el plan de beneficios de salud y no cubiertos
+se encuentra creada con el fin de dar respuesta en función de saldos por cliente, pagos realizados, facturas pagadas, saldos por departamento, etc es ideal para temas de conciliación de cartera con eps y gestión de cobro, se alimenta de 3 archivos tipo Excel: cartera por factura, pagos por factura, cartera por cliente. Un documento Word con reuniones de para la implementación de un software de dispensación de medicamentos con sus ajustes y solicitudes y un documento pdf de una notificación de cobro y suspensión de servicios a una entidad pagadora de salud, el agente genera graficos a través del chat en telegram, y respuestas en apoyo de la semántica gemma.
+
+
 Ipsesita es un asistente en español para consultar cartera, facturas, pagos RBT, ajustes de facturación y comunicaciones de cobro. La información se toma únicamente de los archivos autorizados en `documentos`.
 
 ## Tema y documentos
