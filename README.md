@@ -1,5 +1,8 @@
 # Ipsesita: asistente de cartera de Super_ips
 
+enlace de video-presentación
+https://drive.google.com/file/d/1nDSVM3n4mEM9HalpmP0hoGjPlgiS4Anb/view?usp=drive_link
+
 Proceso basado en asistente de superfresco, se incluyen respuestas en gráficos con apoyo de ia.
 
 IPssita es un asistente de consulta de cartera de una empresa dedica a la prestación de servicios de salud de tecnologías cubiertas por el plan de beneficios de salud y no cubiertos
